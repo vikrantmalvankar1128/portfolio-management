@@ -67,7 +67,7 @@ jobs:
           key: ${{ secrets.SERVER_SSH_KEY }}
           port: ${{ secrets.SERVER_PORT }}
           script: |
-            cd ~/home/u182475428/domains/self-developed.com/public_html/portfolio-management
+            cd /home/u182475428/domains/self-developed.com/public_html/portfolio-management
             git pull origin main
             composer install --no-dev --optimize-autoloader
             php artisan migrate --force
